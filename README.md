@@ -1,5 +1,7 @@
 # Agenda para estéticas: backend
 
+![Studio Élégance, landing de la agenda](https://raw.githubusercontent.com/ItzelOrtix/Portfolio/main/Estetica.png)
+
 API para un sistema de citas de estéticas y salones de belleza. Las clientas agendan por WhatsApp con un bot, reciben un recordatorio el día anterior y el salón ve su agenda actualizada en tiempo real.
 
 Frontend: [EsteticaAgendaFront](https://github.com/ItzelOrtix/EsteticaAgendaFront)
